@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEON PIXEL CLUB</title>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <canvas id="particlesCanvas"></canvas>
+
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">PIXEL</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#features">Why Us</a></li>
+                <li><a href="#quiz">Game Match</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#booking">Book</a></li>
+                <li><a href="#contacts">Contacts</a></li>
+            </ul>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+
+        <section class="hero" id="about">
+            <div class="hero-content">
+                <h1>NEON PIXEL</h1>
+                <p class="hero-subtitle">GAMING CLUB OF THE FUTURE</p>
+                <div class="hero-description">
+                    <p>Welcome to <span class="highlight">NEON PIXEL</span> — 
+                    the first gaming club in Ukraine with esports focus 
+                    and retro aesthetics.</p>
+                    <p>We unite generations: from classic game fans 
+                    to esports athletes in modern disciplines.</p>
+                </div>
+                <a href="#quiz" class="cta-button">FIND YOUR GAME</a>
+            </div>
+        </section>
+
+
+        <section class="features" id="features">
+            <h2>WHY NEON PIXEL</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">01</div>
+                    <h3>Powerful Hardware</h3>
+                    <p>RTX 4090, i9-14900K, 360Hz monitors — play without compromises</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">02</div>
+                    <h3>Retro Zone</h3>
+                    <p>NES, SEGA, PS1 consoles — nostalgia in every pixel</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">03</div>
+                    <h3>Weekly Tournaments</h3>
+                    <p>Prize pool up to $1,500 and player ranking system</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">04</div>
+                    <h3>VR Arena</h3>
+                    <p>Full immersion in virtual reality with friends</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">05</div>
+                    <h3>Bar & Kitchen</h3>
+                    <p>Pizza, rolls, energy drinks — everything for long gaming sessions</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">06</div>
+                    <h3>VIP Rooms</h3>
+                    <p>Private lounges for streaming and team training</p>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="quiz" id="quiz">
+            <h2>GAME MATCH</h2>
+            <p class="quiz-subtitle">Answer 4 questions and we'll find your perfect game!</p>
+            
+            <div class="quiz-container" id="quizContainer">
+
+                <div class="quiz-step active" data-step="1">
+                    <h3>What genre do you prefer?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-btn" data-value="shooter">Shooter</button>
+                        <button class="quiz-btn" data-value="rpg">RPG</button>
+                        <button class="quiz-btn" data-value="strategy">Strategy</button>
+                        <button class="quiz-btn" data-value="racing">Racing</button>
+                        <button class="quiz-btn" data-value="sandbox">Sandbox</button>
+                    </div>
+                </div>
+
+
+                <div class="quiz-step" data-step="2">
+                    <h3>How much time can you play?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-btn" data-value="short">Up to 30 min</button>
+                        <button class="quiz-btn" data-value="medium">1-2 hours</button>
+                        <button class="quiz-btn" data-value="long">All day long</button>
+                    </div>
+                </div>
+
+
+                <div class="quiz-step" data-step="3">
+                    <h3>Who will you play with?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-btn" data-value="solo">Alone</button>
+                        <button class="quiz-btn" data-value="friends">With friends</button>
+                        <button class="quiz-btn" data-value="online">Online team</button>
+                    </div>
+                </div>
+
+
+                <div class="quiz-step" data-step="4">
+                    <h3>What difficulty level?</h3>
+                    <div class="quiz-options">
+                        <button class="quiz-btn" data-value="easy">Easy</button>
+                        <button class="quiz-btn" data-value="normal">Normal</button>
+                        <button class="quiz-btn" data-value="hard">Hardcore</button>
+                    </div>
+                </div>
+
+
+                <div class="quiz-result" id="quizResult">
+                    <h3>YOUR GAME</h3>
+                    <div class="game-card" id="gameCard">
+                        <div class="game-icon" id="gameIcon">?</div>
+                        <div class="game-name" id="gameName">Click "Find"</div>
+                        <div class="game-desc" id="gameDesc">Complete the quiz to get a recommendation</div>
+                        <div class="game-stats" id="gameStats"></div>
+                    </div>
+                    <button class="reset-quiz" id="resetQuiz">TRY AGAIN</button>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="gallery-section" id="gallery">
+            <h2>GALLERY</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/gallery1.png" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/VrZone.png" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/Retro.png" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/Esports.png" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+                <div class="gallery-item centered-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/Vip.png" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+                <div class="gallery-item centered-item">
+                    <div class="gallery-placeholder">
+                        <img src="images/tyrnir.jpg" alt="Gaming Hall" class="gallery-image" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="booking" id="booking">
+            <h2>BOOK A SPOT</h2>
+            <p class="booking-subtitle">Reserve your gaming station now</p>
+            
+            <div class="booking-container">
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="time">Time</label>
+                        <input type="time" id="time" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="players">Number of players</label>
+                        <select id="players" required>
+                            <option value="1">1 player</option>
+                            <option value="2">2 players</option>
+                            <option value="3">3 players</option>
+                            <option value="4">4 players</option>
+                            <option value="5">5+ players</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="zone">Zone</label>
+                        <select id="zone" required>
+                            <option value="standard">Standard Zone</option>
+                            <option value="vip">VIP Lounge</option>
+                            <option value="vr">VR Arena</option>
+                            <option value="retro">Retro Corner</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="your@email.com" required />
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" placeholder="+1 (XXX) XXX-XX-XX" required />
+                    </div>
+                    
+                    <button type="submit" class="book-btn">BOOK NOW</button>
+                </form>
+                
+                <div class="booking-result" id="bookingResult">
+                    <div class="booking-confirmation">
+                        <h3>CONFIRMATION</h3>
+                        <div class="booking-details" id="bookingDetails"></div>
+                        <div class="booking-price" id="bookingPrice"></div>
+                        <p class="booking-message">Information sent to your email. Show this ticket at the entrance.</p>
+                        <button class="reset-booking" id="resetBooking">BOOK AGAIN</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <footer class="contacts" id="contacts">
+            <h2>CONTACTS</h2>
+            <div class="contact-items">
+                <span>Pixel Street, 8</span>
+                <span>neon@pixel.club</span>
+                <span>+1 (234) 567-89-10</span>
+            </div>
+            <div class="social-links">
+                <a href="#">VK</a>
+                <a href="#">TG</a>
+                <a href="#">YT</a>
+                <a href="#">DS</a>
+            </div>
+            <p class="copy">NEON PIXEL CLUB 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+
+        <div class="disclaimer">
+            <p>This website was created for portfolio purposes only.</p>
+            <p>Not functional for real bookings. All images are AI-generated.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!--
+This website was created for portfolio purposes only.
+Not functional for real bookings. All images are AI-generated.
+by GoZamyttim
+-->
